@@ -211,6 +211,7 @@ For current behavior, re-check these official references before making compatibi
 - [CLI Commands](https://github.github.com/gh-aw/setup/cli/)
 - [Creating Agentic Workflows](https://github.github.com/gh-aw/setup/creating-workflows/)
 - [Workflow Structure](https://github.github.com/gh-aw/reference/workflow-structure/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Contributing
 
